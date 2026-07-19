@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e1251b"><title>购物车价格日报</title>
+  <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/cart.css">
+</head>
+<body>
+  <header><a class="brand" href="/"><span>购</span>购物车价格日报</a><nav><button id="syncBtn">立即同步购物车</button></nav></header>
+  <main>
+    <section class="hero cart-hero">
+      <div><p class="eyebrow">JD CART DAILY</p><h1>购物车今天<br><em>涨了吗？</em></h1><p class="intro">脚本每天抓取一次京东购物车。价格计算在本地完成，只把当前价、历史最低和严格 7 日涨跌交给 AI。</p></div>
+      <aside class="sync-card"><div class="sync-icon">↻</div><p class="eyebrow">LAST SYNC</p><h2 id="syncStatus">等待首次同步</h2><p id="syncDetail">启用 Chrome 采集扩展后，运行每日采集器即可积累价格历史。</p><code>python3 scripts/run_cart_daily.py</code></aside>
+    </section>
+    <section class="summary" aria-label="购物车摘要">
+      <div><strong id="itemStat">0</strong><span>购物车商品</span></div><div><strong id="dropStat">0</strong><span>今日降价</span></div><div><strong id="riseStat">0</strong><span>今日涨价</span></div><p id="totalChange">总价暂无变化</p>
+    </section>
+    <section class="analysis-panel" id="analysisPanel" hidden><p class="eyebrow">AI DECISION</p><h2>今日购买建议</h2><div id="analysisContent"></div><small id="analysisMeta"></small></section>
+    <section class="content">
+      <div class="section-title"><div><p class="eyebrow">PRICE MOVEMENT</p><h2>价格波动</h2></div><select id="filterSelect" aria-label="筛选商品"><option value="all">全部商品</option><option value="drop">只看降价</option><option value="rise">只看涨价</option><option value="new">首次记录</option></select></div>
+      <div id="productGrid" class="product-grid"></div><div id="emptyState" class="empty"><span>¥</span><h3>还没有购物车快照</h3><p>先启用 Chrome 采集扩展，再运行 <code>python3 scripts/run_cart_daily.py</code>。</p></div>
+    </section>
+  </main>
+  <div id="toast" role="status"></div>
+  <template id="productTemplate"><article class="product-card cart-product"><div class="card-top"><span class="status"></span><span class="samples"></span></div><a class="product-link" target="_blank" rel="noopener"><div class="product-image"><img alt="" loading="lazy"><span>JD</span></div><h3></h3></a><div class="prices price-metrics"><div><small>当前价</small><strong class="current"></strong></div><div><small>历史最低</small><strong class="historical-low"></strong></div><div><small>近7日</small><strong class="week-change"></strong></div></div><div class="change-line"><strong class="change"></strong><span class="percent"></span></div><p class="low"></p></article></template>
+  <script src="/app.js" defer></script>
+</body></html>

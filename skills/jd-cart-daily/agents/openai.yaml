@@ -1,0 +1,4 @@
+interface:
+  display_name: "京东购物车日报"
+  short_description: "每日逐件分析当前价、历史最低价、七日涨跌与购买建议"
+  default_prompt: "Use $jd-cart-daily to check today’s JD cart and return a per-item price table with buying advice."

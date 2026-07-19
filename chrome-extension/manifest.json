@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "京东购物车价格采集器",
+  "version": "0.3.5",
+  "description": "把已登录京东购物车中的商品和价格发送到本机价格监控服务。",
+  "host_permissions": ["http://127.0.0.1:8787/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://cart.jd.com/*"],
+      "js": ["normalizer.js", "capture.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://cart.jd.com/*"],
+      "js": ["relay.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+.cart-hero{min-height:470px}
+.sync-card{background:#171412;color:#fff;padding:32px;box-shadow:12px 12px 0 #ded6cc}
+.sync-card .eyebrow{color:#ff645b}.sync-card h2{font:400 31px Georgia,"Noto Serif SC",serif;margin:8px 0 12px}
+.sync-card>p:not(.eyebrow){color:#aaa;line-height:1.6;font-size:13px}.sync-card code{display:block;background:#292522;padding:13px;overflow:auto;color:#f6c8c4;font-size:11px}.sync-icon{float:right;font-size:36px;color:#555}
+.analysis-panel{margin-top:55px;background:#fff;border-left:5px solid var(--red);padding:30px 35px}.analysis-panel h2{font:400 30px Georgia,"Noto Serif SC",serif;margin:0 0 16px}.analysis-panel div{white-space:pre-wrap;line-height:1.8}.analysis-panel small{display:block;color:var(--muted);margin-top:15px}
+.section-title select{background:transparent;border:1px solid var(--line);padding:11px 30px 11px 12px;border-radius:4px}.samples{font-size:10px;color:var(--muted)}
+.cart-product .change-line{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:17px;padding-top:14px}.change-line strong{font-size:14px}.change-line span{font:18px Georgia,serif}
+.price-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.price-metrics strong{font-size:17px}.week-change.insufficient{font:12px system-ui;color:var(--muted)}
+.down{color:var(--green)!important}.up{color:var(--red)!important}.low{color:var(--muted);font-size:11px;margin:13px 0 2px}.no-filter-result{color:var(--muted);grid-column:1/-1;text-align:center;padding:50px}
